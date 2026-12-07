@@ -1,7 +1,7 @@
 # Seconde Main — CTF routeur
 
 CTF en mode histoire, jouable dans le navigateur. Tu achètes un vieux routeur **Kerlynx KX-300N** dans un vide-grenier et tu le démontes chapitre par chapitre pour découvrir ce que son ancien propriétaire y a laissé.
-
+site est en ligne sur https://vbenji23.github.io/seconde-main-ctf/
 ## Les 6 chapitres
 
 1. **L'annonce** : métadonnées de photo
